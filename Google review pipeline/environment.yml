@@ -1,0 +1,11 @@
+name: app_environment
+channels:
+  - snowflake
+dependencies:
+  - matplotlib=*
+  - pandas=*
+  - plotly=*
+  - seaborn=*
+  - snowflake-ml-python=*
+  - snowflake-snowpark-python=*
+  - wordcloud=*
